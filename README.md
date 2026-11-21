@@ -2,6 +2,8 @@
 
 # axum-test-helper
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/axum-test-helper&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/axum-test-helper&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/axum-test-helper&ref=main&action=deploy)
+
 `axum-test-helper` exposes [`axum`] original TestClient, which is private to the [`axum`] crate
 
 More information about this crate can be found in the [crate documentation][docs].
